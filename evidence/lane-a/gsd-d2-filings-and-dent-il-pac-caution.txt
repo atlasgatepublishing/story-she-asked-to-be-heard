@@ -1,0 +1,12 @@
+EVIDENCE GRAB: Greater Springfield Democrats D-2 filings on elections.il.gov (crawl text) and a caution record
+Captured: December 9, 2026, from search engine crawls. Direct page fetch failed: the browser fetch service errored on every attempt this session, so these grabs are crawl text, kept with source URLs and dates per the evidence rule.
+
+1. Greater Springfield Democrats, D-2 Quarterly Report, reporting period 1/1/2026 thru 3/31/2026, filed 4/15/2026 12:29:38 AM. Identification No. Political Action 12326. Address 813 W Edwards St, Springfield, IL 62704. Total receipts $1,035.00 (individual contributions itemized $250.00, not itemized $510.00; transfers in itemized $250.00, not itemized $25.00; in kind $131.69). Total expenditures $131.69. Funds available at close $8,726.00. Signed James Wheeler, 4/15/2026. Schedule A itemized: Kopel, Carolyn, $250.00, 1/23/2026.
+Source: elections.il.gov CDPDFViewer crawl of that filing.
+
+2. Greater Springfield Democrats, D-2 Quarterly Report, 10/1/2025 thru 12/31/2025, filed 1/14/2026. Total receipts $6,170.00; total expenditures $1,168.26; funds at close $7,822.69. Signed James Wheeler.
+Source: elections.il.gov CDPDFViewer crawl of that filing.
+
+3. Houlihan Campaign Fund itemized expenditures (elections.il.gov Itemized Expenditure Print crawl) show payments TO Greater Springfield Democrats of $1,000.00 on 10/21/2025 and $250.00 on 12/8/2025, purpose Contribution. These are money into the group, not money to Bergschneider, and are kept here only so nobody misreads them later.
+
+4. CAUTION, different person: Dent-IL-PAC, the Political Action Committee of the IL State Dental Society, SBE committee ID 1043 (followthemoneyil.com/committees/sbe/1043 crawl, December 9, 2026). Its current officers list includes Betty Bergschneider, title Gov. Rel., Springfield, IL. Its Q1 2026 D-2 (filed 4/2/2026) and A-1 (filed 5/19/2026) belong to that PAC. Betty Bergschneider is not Tara Bergschneider. Nothing in this lane merges them.

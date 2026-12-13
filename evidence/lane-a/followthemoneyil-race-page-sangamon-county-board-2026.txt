@@ -1,0 +1,20 @@
+EVIDENCE GRAB: Follow the Money IL race page, Member, County Board Sangamon, 2026 cycle
+Source URL: https://www.followthemoneyil.com/analytics/state-races/member-county-board-sangamon?period=cycle:2026
+Captured: December 9, 2026, from the search engine crawl of the page (crawl about 4 days old at capture). This mirror republishes Illinois State Board of Elections local receipts data; its data status line reads "Local receipts: 2026-12-03" and "latest ISBE data: Dec 3, 2026."
+Direct page fetch failed: the browser fetch service errored on every attempt this session, so this grab is the crawl text, kept with its source URL and date per the evidence rule.
+
+Race totals shown: 13 candidates, 77 donors, 109 contributions, $46,273.25 total receipts, $0.00 outside spending.
+
+Candidate committee rows visible in the crawl:
+Sheila Feipel, candidate 54212, Friends of Sheila Feipel, committee 41310, $20,150.50
+Miguel M. Valente, 53590, Friends of Miguel Valente, 40688, $13,356.02
+Anthony J DelGiorno, 26635, Friends of Tony DelGiorno, 24388, $12,084.00
+James Schackmann, 45582, Friends of James Schackmann, 36924, $5,606.10
+Paul Truax, 46277, People for Paul Truax, 37547, $2,854.00
+Patricia Hayes, 43450, Friends of Patricia Hayes, 36082, $2,193.69
+Richard King, 54328, Richard King Sangamon County Board District 7, committee 41454, $0.00
+Lanae Clarke, 54267, Friends for Lanae Clarke, 41375, $0.00 (second crawl)
+Justin Davsko, 52913, Friends of Justin Davsko, 40181, $0.00 (second crawl)
+Connie Sebok, 54268, Friends of Connie Sebok, 41377, $0.00
+
+Friends of Tara Bergschneider does not appear in the visible committee rows of either crawl. The page claims 13 candidates and 10 rows were visible across the two crawls, so the excerpt may be truncated. Her absence from this grab is recorded as Not found in the mirror's indexed rows, not as proof no committee record exists anywhere. The settling source is a direct committee search at elections.il.gov.

@@ -1,0 +1,20 @@
+EVIDENCE GRAB: Illinois Sunshine, Greater Springfield Democrats committee record and its 2026 donations to candidates
+Source URLs:
+https://www.illinoissunshine.org/committees/12326/
+https://www.illinoissunshine.org/search/?term=Greater Springfield Democrats (search results crawl)
+https://illinoissunshine.org/committees/friends-of-patricia-hayes-36082/
+Captured: December 9, 2026, from search engine crawls of those pages (crawls 1 to 13 days old at capture). Illinois Sunshine republishes Illinois State Board of Elections filings.
+Direct page fetch failed: the browser fetch service errored on every attempt this session, so these grabs are crawl text, kept with source URLs and dates per the evidence rule.
+
+Greater Springfield Democrats: Political Action Committee, SBE committee ID 12326. Purpose: "Political and Financial support of local Democrat candidates promote principles of the Democrat party." Its September 30, 2026 quarterly report shows funds available $5,640.01, debts $0.00.
+
+Donations BY Greater Springfield Democrats shown in the Sunshine receipts index (donor name Greater Springfield Democrats, receiving committee, amount, date):
+Friends of Patricia Hayes, $500.00, Sep 30, 2026
+Friends of Tony DelGiorno, $500.00, Sep 05, 2026
+Friends of Sheila Feipel, $500.00, Aug 31, 2026
+Friends of Marc Bell, $1,000.00, Aug 22, 2026
+Friends of Miguel Valente, $500.00, Aug 19, 2026
+Illinois Democratic County Chairs' Assn, $1,500.00, Aug 07, 2026
+The index reports 24 receipt rows for this donor; the rows above are the ones visible in the crawl. No row naming Friends of Tara Bergschneider was visible in the crawl. Her name also does not appear on the Friends of Patricia Hayes page beyond the shared donor line.
+
+What this proves and does not prove: the group's giving pattern to Sangamon County Democratic candidates in this cycle is documented at $500 a candidate in the visible rows. It does not prove the amount of the group's donation to Bergschneider's campaign, which her own September 22, 2026 thank you post confirms existed. That amount stays Not found until her committee's filing or the group's own itemized filing naming her committee is in hand.

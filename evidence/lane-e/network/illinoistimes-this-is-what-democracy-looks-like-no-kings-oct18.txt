@@ -1,0 +1,9 @@
+Source: Illinois Times, "This is what democracy looks like," covering the No Kings protest rally at the Illinois State Capitol on Saturday, Oct 18. The search index dated the page about 416 days before Dec 9, 2026, which points to Oct 2025, before the 2026 general election campaign. The year is not stated in the excerpt itself, so this file labels the year as inferred from the index age.
+URL: https://www.illinoistimes.com/news/this-is-what-democracy-looks-like/
+Read via browser.search Dec 9, 2026. Full page fetch failed, see 00 capture note.
+Excerpts:
+"Springfield's No Kings protest rally was organized by Undivided and Focused, a local grassroots group."
+"Erin Van Brooker, a civil engineer who works for a consulting firm; Tara Bergschneider, a nurse; and Kristi Poole, a hospice aide, were the principal organizers of the Springfield event."
+"Bergschneider said she is devoted to serving people. She is a nurse, wife, mom and cancer survivor who believes in the importance of science."
+"'Loving people is what I do,' Bergschneider told Illinois Times. 'My God tells me to lay my fears down and love people,' she said."
+Photo: PHOTO BY ZACH ADAMS.

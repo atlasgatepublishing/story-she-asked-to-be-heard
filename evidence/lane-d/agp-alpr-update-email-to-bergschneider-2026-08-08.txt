@@ -1,0 +1,38 @@
+# Email
+
+## Message
+
+From: AtlasGatePublishing <atlasgatepublishing@gmail.com>  
+To: Tara.Bergschneider@icloud.com  
+Subject: Atlas Gate Publishing // Update on our ALPR FOIA Denial & PAC Review  
+Sent: Sat, 8 Aug 2026 10:20:25 -0500  
+Sent (UTC): 2026-08-08T15:20:25.000Z  
+Sent (America/Chicago): 2026-08-08T10:20:25.000-05:00  
+Gmail message: 19fe1f60ab0e644d  
+Thread: 19fe1c632062101d  
+Message-ID: CAPTKO_BsMheVsxTrh__-3sqYZi0vQPO4ai84i48T3n1=FtBzUg@mail.gmail.com  
+Body coverage: full  
+Body format: markdown  
+
+## Attachments
+
+- FOIA Request_ Flock Safety ALPR System Audit (1).pdf (application/pdf, 4508741 bytes)
+  MIME part: 1  
+  Download reference: 19fe1f60ab0e644d/1  
+  Content ID: <19fe1c62f302cf19931>  
+  Disposition: attachment; filename="FOIA Request_ Flock Safety ALPR System Audit (1).pdf"  
+
+## Body
+
+Hi Tara,
+Thank you for reaching out and for your support.
+
+As we mentioned, we have officially submitted our Request for Review regarding the Springfield Police Department's denial of our public records request (FOIA #47213) to the Public Access Counselor (PAC).
+
+To give you a quick rundown of the story we are getting ready to publish: we filed a straightforward public records request asking for administrative and financial records regarding their Flock Safety automated license plate reader contract such as vendor invoices, the Master Services Agreement, system configuration rules, and administrative audit logs. We never asked for raw license plate scans or camera locations. Yet, the department issued a blanket denial and spent its response defending against information we never requested, claiming they couldn't give us physical camera addresses and installation coordinates.
+
+We’ve attached our original request, the official denial letter, this is a complete look at our upcoming story covering the situation.
+
+Best regards,
+
+Atlas Gate Publishing

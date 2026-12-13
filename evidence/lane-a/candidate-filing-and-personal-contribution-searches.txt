@@ -1,0 +1,12 @@
+EVIDENCE GRAB: Candidate filing record and personal contribution searches
+Captured: December 9, 2026, from search engine crawls. Direct page fetch failed: the browser fetch service errored on every attempt this session, so these grabs are crawl text, kept with source URLs and dates per the evidence rule.
+
+1. Sangamon County Clerk candidate filing listing, March 17, 2026 primary (sangamondepartments.blob.core.windows.net, Clerk/Elections candidate listing PDFs, crawls December 9, 2026): County Board District 7, Democratic, Tara Bergschneider, filed 10/27/25 at 8:30 AM. Richard (Rich) King, Republican, filed 10/31/25 at 11:43 AM. The November 3, 2026 general election listing carries the same two names for District 7.
+
+2. Personal contributions under the name Tara Bergschneider: no itemized contribution by her to any candidate or committee surfaced in the Illinois mirrors searched (Illinois Sunshine, Follow the Money IL, Transparency USA, Illinois Election Data) or in federal sources searched. Elections Simplified's District 7 race page states "Campaign finance information not available" for her (page updated August 18, 2026, noted in the earlier check).
+
+3. Personal contributions under the name Tara Gilmore: no Illinois contribution record found. The Tara Gilmores surfaced in search are other people: Tara Denise Gilmore of East St. Louis (data broker listing), Tara Gilmore-Low, a Texas lawyer in Abilene, and a Tara Gilmore West, a school alumna donor listing. None is the New Berlin candidate.
+
+4. Federal: no FEC contribution record for a Bergschneider of New Berlin, Illinois. The federal Bergschneider donor in the record is Jonathan M. Bergschneider of Irvine, California (HCP Inc.), a different person (campaignmoney.com crawl of FEC data, December 9, 2026).
+
+These are Not found results from indexed public sources, stated with the sources named. The settling source for itemized Illinois contributions is the State Board of Elections contributor search at elections.il.gov, which could not be pulled directly in this session because the page fetch service failed.

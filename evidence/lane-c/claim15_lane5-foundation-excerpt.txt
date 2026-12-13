@@ -1,0 +1,15 @@
+SOURCE: /home/hatch/workspace/taylorville-deep-dive/van-meter-deep-dive/lane-5-pac-campaign-money.md, captured Dec 9, 2026
+8:Saved document: docs/foundation-1189-D2-Q1-2026.pdf (D-2 Quarterly Report, Sangamon County Republican Foundation, 1/1/2026 thru 3/31/2026, 9 pages, valid PDF, downloaded from elections.il.gov).
+14:| Foundation is committee ID 1189, Political Action, Active, Van Meter is Chair | documented |
+19:| Overlap with a county vendor, Hanson Professional Services Inc. | documented (donor in the Q1 2026 D-2 and a county contractor in county board minutes) |
+23:## Section A: Sangamon County Republican Foundation, committee 1189
+30:- Committee ID: 1189
+41:- Treasurer: Hasara, Karen, PO Box 1495, Springfield, IL 62702-1495
+60:Reporting period 1/1/2026 thru 3/31/2026. Filed 4/13/2026 7:33:11 AM, electronically. Signed by treasurer Karen Hasara. Saved as docs/foundation-1189-D2-Q1-2026.pdf.
+89:- Hanson Professional Services Inc., 1525 South Sixth Street, Springfield, IL 62703, 2/17/2026, $1,000.00 (see the vendor overlap in Section C)
+101:- To the Paula Crouch sheriff committee, PO Box 3042, Springfield, IL 62708, listed in the PDF text extraction as "Friends of Paul Crouch" with beneficiary "Friends of Paul Crouch": $25,000.00 on 3/4/2026, $15,000.00 on 3/13/2026 and $10,000.00 on 3/23/2026, total $50,000.00, purpose "Candidate support." Note: PO Box 3042 is the address other filings give for Friends of Paula Crouch, and Illinois Times reporting on the 2026 sheriff race (reported) states the foundation gave $25,000 to Crouch. The "Paul" spelling appears to be a filing or extraction artifact. Verify against the PDF image before printing the committee name from this schedule.
+129:Source: Illinois Sunshine committee page for ID 1189, which republishes State Board of Elections data. Latest dates shown run through Sep 30, 2026. These are cumulative all time totals, not one cycle, and the lane did not re-fetch each underlying D-2.
+137:- Hasara for Mayor: $37,127.01, latest Oct 1, 2013
+142:- Hanson Professional Services Inc.: $19,000.00, latest Feb 17, 2026
+150:- Q1 2026: $50,000.00 to the Crouch sheriff committee and $20,000.00 to the Sangamon County Republican Central Committee (documented, Section A2).
+165:- Related committee (reported, Illinois Sunshine): Sangamon County Board Republican Election Committee, Political Action, listed as related because of "Officers with the same name." That related committee is ID 10535, purpose "To support the election of Republican candidates to the Sangamon County Board," with funds of $65,533.95 on its Mar 31, 2026 report (reported). It also lists the foundation, ID 1189, as related by the same officer name. This three committee officer overlap (foundation 1189, board election committee 10535, Friends of Andy Van Meter 40105) is reported by Illinois Sunshine and is consistent with the foundation detail page, but the officer lists for 10535 and 40105 were not fetched from elections.il.gov in this lane. Gap.

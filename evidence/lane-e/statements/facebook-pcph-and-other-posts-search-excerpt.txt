@@ -1,0 +1,36 @@
+Read via browser.search December 9, 2026. Full Facebook page opens failed, see CAPTURE-NOTE file. Items below are search returns only.
+
+1. April 8, 2026 PCPH prepared remarks, task supplied permalink https://www.facebook.com/groups/1878372942941727/permalink/1885421282236893/
+Status: Not found in search. A search on the permalink number returned no Bergschneider result. No verbatim text from that specific Facebook post was captured in this session. The prepared remarks text that search did return is the Change.org update captured in changeorg-prepared-remarks-accountability-follow-through-search-excerpt.txt
+
+2. July 27, 2026 PCPH post, search session 7643800236933865125, result 1
+URL: https://www.facebook.com/groups/1878372942941727/permalink/1977420209703666/
+Search summary, paraphrase, not verbatim: a campaign post dated 2026-07-27 in PCPH, attributed to Tara Jeannine Bergschneider, framing the District 7 race around connections among local officials and discussing Republican organization, township government, broadband development, and land management.
+Caption quote returned verbatim by search: "#PoliticsIsPeople #ThisIsPersonal"
+The word assembly was not returned in the text of this post. No statement about secrecy, shell companies, or accountability was returned for this July 27 post.
+
+3. May 1 and May 2, 2026 PCPH posts about the petition and a shared witness approach, search session 994315055933906597
+URLs: https://www.facebook.com/groups/1878372942941727/permalink/1904251850353836/ and https://www.facebook.com/groups/1878372942941727/permalink/1904730283639326/
+Caption quote returned verbatim: "Do you want us to keep going? Because I believe we keep going!"
+Caption quote returned verbatim: "For transparency sake. For the record & removing ambiguity."
+Search summary, paraphrase: she described a shared witness approach with Erin for sensitive conversations to keep things accountable and transparent, and invited the other party to bring someone too. That summary wording is the search engine summary, not a verified verbatim quote, and is labeled paraphrase in the findings file.
+
+4. April 24, 2026 PCPH draft petition post, search session 129416413093125797, result 3
+URL: https://www.facebook.com/groups/1878372942941727/permalink/1898067467638941/
+Search summary, paraphrase: image of a document labeled ".draft.42026TD Petition for a Vote of No Confidence and New Democratic Caucus Leadership" dated April 24, 2026, addressed to Democratic members of the Sangamon County Board, calling for removing Tony DelGiorno as Democratic Caucus Leader, citing failures to uphold public trust, communicate honestly, listen to residents, and act transparently, with six requested actions including a formal vote and publicly recording positions. Caption in search summary: "Petition DRAFT ALERT, feedback welcomed and encouraged!" Wording beyond that caption is summary, not verified verbatim.
+
+5. Illinois Times contested races overview, October 22 to 28, 2026 issue, search session 1785008962395922085
+URL: https://www.illinoistimes.com/news/an-overview-of-contested-county-board-races/
+Verbatim quotes returned by search, attributed to Bergschneider in answer to priorities question:
+"Protecting our meaningful engagement and making sure that government is reaching the people that it was elected to serve."
+"To restore the partnership between elected officials and the constituents and, because of the direction economic development has taken in our region, developing that shared decision-making process between the public and the private sectors, capitalizing on our essential resources for daily life and operations."
+
+6. ActBlue campaign page, search session 1785008962395922085
+URL: https://secure.actblue.com/donate/votetarab
+Verbatim excerpt returned by search:
+"I am Tara Bergschneider, and I am running for Sangamon County Board District 7 because the people who live here should help shape what happens here."
+"Where nobody needs an inside connection before their voice matters."
+"We make good trouble when public business drifts beyond public reach."
+
+7. Searches for the exact words conviction, authorities, and law enforcement in her own public statements, search sessions 626780944204848805 and 8717057267994353317
+Status: Not found. No public statement by Bergschneider using the word conviction, the word authorities as a phrase about working with authorities, or a law enforcement statement in her own words was returned. The law enforcement hits returned were about other people or were commenter words, not hers.

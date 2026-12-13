@@ -1,0 +1,18 @@
+Search log, 2026-12-09, browser.search only. No capture of any data broker page was saved, by instruction, because those pages mix the name question with home addresses and phone numbers.
+
+Queries run for the Gilmore name:
+1. "Tara Gilmore" Springfield Illinois nurse activist
+2. "Tara Gilmore" Illinois nurse Springfield
+3. "Tara J. Gilmore" Illinois
+4. "Tara Gilmore" "New Berlin" Illinois
+5. "Gilmore" "Bergschneider" Tara, with broker domains excluded in the query text
+6. "Tara Gilmore" nurse Illinois Springfield Memorial OR HSHS OR Heritage
+
+Result pattern: every result that linked Gilmore to Bergschneider was a data broker people search page (UnMask, SmartBackgroundChecks, AdvancedBackgroundChecks, CheckPeople, Information.com, TruePeopleSearch and similar). Those pages were not used to resolve the identity question and were not captured. The remaining Gilmore results were for other people in other places, including a Tara Gilmore listed as an ED Outreach Nurse Coordinator at Dayton Childrens Hospital in Ohio, a Tara J Gilmore listed as a 2014 teacher at Chatom Union in Alabama, and a Tara Gilmore who was an authorized official for a medical practice in Lagrange, Indiana. None of those carries any Sangamon County, Springfield, New Berlin, nurse in Illinois, activist, or candidate marker, and none was treated as this subject.
+
+Queries run for a pre 2025 footprint under Bergschneider:
+1. "Tara Bergschneider" before 2025 OR 2024 OR 2023 OR 2022 Springfield
+2. "Tara Bergschneider" letter editor OR opinion OR comment Illinois Times
+Result pattern: no news, letter, petition, candidacy, or organizational item dated before 2025 was returned. One aggregator result, Wiza, in a separate capture, lists a Tara Bergschneider at a Springfield health care employer with an update date of April 30, 2024. Wiza is a business contact aggregator, so that item is recorded in the findings as weak and unverified, not as a resolved record.
+
+Illinois Department of Public Health Health Care Worker Registry: a search result pointed to a worker detail page, but the search text did not show a name, so no finding was drawn from it.

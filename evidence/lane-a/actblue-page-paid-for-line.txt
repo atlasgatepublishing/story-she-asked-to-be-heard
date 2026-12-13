@@ -1,0 +1,16 @@
+EVIDENCE GRAB: ActBlue donation page for Tara Bergschneider
+Source URL: https://secure.actblue.com/donate/votetarab
+Captured: December 9, 2026, from the search engine crawl of the page (crawl about 42 days old at capture). Direct page fetch failed: the browser fetch service errored on every attempt this session, so this grab is the crawl text, kept with its source URL and date per the evidence rule.
+
+Text captured from the page:
+"I am Tara Bergschneider, and I am running for Sangamon County Board District 7 because the people who live here should help shape what happens here."
+"Every contribution is a seed of trust."
+"Give $7 for District 7."
+"Give $70 to help us reach another road."
+"Give $700 to help us build the reach to win."
+"Paid for by the Friends of Tara Bergschneider."
+"A copy of our report filed with the State Board of Elections is (or will be) available on the Board's official website (www.elections.il.gov) or for purchase from the State Board of Elections, Springfield, Illinois."
+
+Also captured: the ActBlue directory lists her under "Sangamon County-Exec Coun-7, 2026" (secure.actblue.com directory crawl, December 9, 2026).
+
+What this proves: the committee name Friends of Tara Bergschneider is the name her campaign itself used, on its own donation page and on its yard signs. It does not show any dollar total; ActBlue does not publish a running total on the page.

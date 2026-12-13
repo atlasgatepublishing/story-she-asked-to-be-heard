@@ -1,0 +1,5 @@
+Capture note, Lane E, read date December 9, 2026
+browser.open failed with a tool failure (browser-service exited with code 1) on every attempt in this session, including the Facebook permalink supplied in the task, the Substack piece, the Change.org petition via search session, the candidate questionnaire via search session, and the August 11, 2026 minutes via search session.
+Per instruction, those opens were not repeated through another tool or endpoint.
+The captures in this folder are therefore browser.search result excerpts, saved as text files on December 9, 2026, each naming its source URL and the search session that returned it. They prove the wording of the excerpts quoted in the findings file. They are not full page captures.
+One full document was already held in the shared dive folder and was copied into this folder: sangamon-county-board-minutes-2026-08-11.pdf, from Lane D evidence.

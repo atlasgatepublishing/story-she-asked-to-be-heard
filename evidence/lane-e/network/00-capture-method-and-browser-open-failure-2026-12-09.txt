@@ -1,0 +1,3 @@
+Capture method, Lane E, read Dec 9, 2026
+browser.open was attempted Dec 9, 2026 for 10 URLs, including the State Journal Register Oct 29, 2026 article, four Illinois Times articles, ActBlue votetarab, Civoren, Elections Simplified, GoodParty.org, and Data Center Signal. Every attempt returned the same tool error: browser-service exited with code 1, browser_open failed. That is a local worker failure, not evidence that any source site failed or blocked access.
+Because full page fetches could not be saved, each evidence file in this folder is a verbatim excerpt capture from browser.search results returned Dec 9, 2026, with the source URL and the date or issue date shown by the source or the search result. No file in this folder records a home address or phone number.

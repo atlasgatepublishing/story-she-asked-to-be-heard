@@ -1,0 +1,10 @@
+EVIDENCE GRAB: Follow the Money IL candidate profile, Richard King (her opponent)
+Source URL: https://www.followthemoneyil.com/candidates/54328?period=cycle:2026
+Captured: December 9, 2026, from the search engine crawl of the page (crawl about 4 days old at capture). Mirror of Illinois State Board of Elections data, local receipts through December 3, 2026.
+Direct page fetch failed: the browser fetch service errored on every attempt this session, so this grab is the crawl text, kept with its source URL and date per the evidence rule.
+
+Profile shows: Office Member, District County Board Sangamon, Party Republican, residence county Sangamon.
+Committee row: "Richard King Sangamon County Board District 7", status Active, last activity "2026-10-02 filing", reporting Quarterly, Raised $0.00, Spent $0.00.
+Candidacies: 2026 General Election, open seat; 2026 General Primary, open seat, won.
+
+Why this is in the file: it is the fair comparison point. Her opponent's committee is registered (committee ID 41454) and filed, and still reported zero dollars raised and zero spent in the mirror's data. A small, low dollar District 7 race is what the record shows on both sides.
